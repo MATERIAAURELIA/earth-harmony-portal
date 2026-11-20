@@ -64,3 +64,6 @@ Shape: one cumulative page that grows + per-session pages under it (linked from 
 - ARCHETYPES to build out: the SKILLS each archetype has · deeper LIGHT and SHADOW · guests can ADD THEIR OWN archetypes.
 - One archetype set shared by the portal + Move Your Mythology deck (gold-line art). Fool + Trickster now exist.
 - His words: "there's so much here. We're just starting simple."
+- 🌐 FOLLOW-UP RESOURCE on the website: helps guests explore their mission, vision and quest. "Awaken the mythic ordinariness."
+- 🔬 FABLE RESEARCH: LILA / LEELA, the game of life (Gyan Chaupar, the Indian board game of karma and liberation that became Snakes and Ladders; Harish Johari's "Leela: Game of Knowledge"), plus similar ideas for gamifying life mythically, to give perspective.
+- ⭐ THE ONBOARDING INSIGHT (Marcus, verbatim): "it's not better soundbaths - it's a reason to come back - because it feeds your journey."
