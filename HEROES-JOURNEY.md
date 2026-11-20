@@ -67,3 +67,4 @@ Shape: one cumulative page that grows + per-session pages under it (linked from 
 - 🌐 FOLLOW-UP RESOURCE on the website: helps guests explore their mission, vision and quest. "Awaken the mythic ordinariness."
 - 🔬 FABLE RESEARCH: LILA / LEELA, the game of life (Gyan Chaupar, the Indian board game of karma and liberation that became Snakes and Ladders; Harish Johari's "Leela: Game of Knowledge"), plus similar ideas for gamifying life mythically, to give perspective.
 - ⭐ THE ONBOARDING INSIGHT (Marcus, verbatim): "it's not better soundbaths - it's a reason to come back - because it feeds your journey."
+- 🃏 STUDY: "The Five Agreements Game: A Chivalry of Relationships" (Olivier Clerc, 2014). Marcus owns it, unopened. Card types to learn from: 25 relationship (situation) cards · 5 agreement (principle) cards · 25 prize cards · 25 bonus gift-agreement cards + booklet + notepad. Mirrors our needs: situation → principle → reward → gift to someone else.
