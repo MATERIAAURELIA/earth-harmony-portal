@@ -57,3 +57,10 @@ Shape: one cumulative page that grows + per-session pages under it (linked from 
 ## Next (Marcus, Oct 10)
 - Results/field-study numbers go NEXT TO THE BOOKING SECTION on the website (proof right where people decide).
 - The portal runs for ANY event: home journeys, partner studios (Ekatra, Yoga Within), Roots B2B community baths, drum circles (Pulse of Life), corporate team building. MAT idea: a per-event-type metric set — e.g. drum circles/team building measure Connection · Energy · Belonging · Stress · Joy (the HR outcomes from the drum research brief) → corporate case studies with real numbers.
+
+## 🎴 THE OPENING-CIRCLE GAME (Marcus, Nov 19 2026 late) — vision, start simple
+- Guests arriving at the home studio PICK A CARD → it asks where they are on their journey → gives a prompt / idea to reflect on in the OPENING CIRCLE.
+- The journey itself = a vehicle for alchemy / transformation. People need help reflecting on WHY they came and the layers: relaxation, yes, but is it serving their greater mission in life, their current mission, their current soul journey?
+- ARCHETYPES to build out: the SKILLS each archetype has · deeper LIGHT and SHADOW · guests can ADD THEIR OWN archetypes.
+- One archetype set shared by the portal + Move Your Mythology deck (gold-line art). Fool + Trickster now exist.
+- His words: "there's so much here. We're just starting simple."
