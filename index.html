@@ -1922,7 +1922,9 @@ const urlParams = new URLSearchParams(window.location.search);
 const _d = new Date();
 function todayRoom() { var d = new Date(); return 'S' + d.getFullYear() + String(d.getMonth()+1).padStart(2,'0') + String(d.getDate()).padStart(2,'0'); }
 // STALE-ROOM GUARD (Nov 26): a dated room in the URL that isn't today (iPad left open / old bookmark) falls back to today's room.
-let sessionId = (function(){ var q = urlParams.get('session'); return (q && !(/^S\d{8}$/.test(q) && q !== todayRoom())) ? q : todayRoom(); })();
+// LATE CHECK-OUT (Dec 8): ?session=SYYYYMMDD&late=1 opens a dated room up to 3 days back (emailed next-morning check-out links).
+function lateOk(q){ if(urlParams.get('late')!=='1'||!/^S\d{8}$/.test(q))return false; var d=new Date(+q.slice(1,5),+q.slice(5,7)-1,+q.slice(7,9)); var age=(new Date().setHours(0,0,0,0)-d)/864e5; return age>=0&&age<=3; }
+let sessionId = (function(){ var q = urlParams.get('session'); return (q && (lateOk(q) || !(/^S\d{8}$/.test(q) && q !== todayRoom()))) ? q : todayRoom(); })();
 let allData = JSON.parse(localStorage.getItem('ehp_data') || '[]');
 let community = JSON.parse(localStorage.getItem('ehp_community') || '[]');
 // Hydrate from SyncStore on init
@@ -1982,7 +1984,7 @@ function joinSession(code) {
 
 function pushCheckin(data) {
   // stale-room guard at save time too (page left open overnight)
-  try { if (/^S\d{8}$/.test(sessionId) && sessionId !== todayRoom()) { joinSession(todayRoom()); } if (/^S\d{8}$/.test(data.session || '') && data.session !== todayRoom()) data.session = todayRoom(); } catch (e) {}
+  try { if (!lateOk(sessionId) && /^S\d{8}$/.test(sessionId) && sessionId !== todayRoom()) { joinSession(todayRoom()); } if (!lateOk(data.session || '') && /^S\d{8}$/.test(data.session || '') && data.session !== todayRoom()) data.session = todayRoom(); } catch (e) {}
   // OUTBOX (Nov 26): every record is kept on the device until Firebase confirms it.
   // Fixes lost check-outs when Wi-Fi blinks or the screen closes mid-save.
   try {
